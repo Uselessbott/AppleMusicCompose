@@ -35,7 +35,9 @@ fun ArtistCircleCard(
             model = imageUrl, contentDescription = artistName,
             contentScale = ContentScale.Crop,
             modifier = Modifier.size(150.dp).clip(RoundedCornerShape(200.dp)),
-        )        Spacer(Modifier.height(8.dp))
+        )
+
+        Spacer(Modifier.height(8.dp))
         Text(text = artistName, fontSize = 18.sp, color = Color.White.copy(alpha = 0.7f))
     }
 }
