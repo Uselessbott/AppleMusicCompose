@@ -291,7 +291,10 @@ EOF
 
 # ============================================================
 # SongCard.kt
-# ============================================================write_component "$COMP_DIR/SongCard.kt" <<'EOF'
+
+# ============================================================
+
+write_component "$COMP_DIR/SongCard.kt" <<'EOF'
 package com.applemusic.compose.ui.components
 
 import androidx.compose.foundation.clickable
