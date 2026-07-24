@@ -528,8 +528,8 @@ echo ""
 echo "2. AppleMusicApp.kt NavHost — ensure these entries exist:"
 echo "   composable(\"${Routes.PLAYER}?index={index}\", ...) { MusicPlayerScreen(...) }"
 echo "   composable(\"${Routes.ARTIST}?index={index}\", ...) { ArtistScreen(...) }"
-echo "   composable(Routes.MUSIC_LIST) { MusicListScreen(...) }"
-echo "   composable(Routes.ARTIST_LIST) { ArtistListScreen(...) }"
+echo '   composable(Routes.MUSIC_LIST) { MusicListScreen(...) }'
+echo '   composable(Routes.ARTIST_LIST) { ArtistListScreen(...) }'
 echo ""
 echo "(These files are NOT modified by this script to prevent overwrites)"
 
