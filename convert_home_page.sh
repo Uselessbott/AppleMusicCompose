@@ -526,8 +526,8 @@ echo "   const val PLAYER = \"player\""
 echo "   const val ARTIST_LIST = \"artistlist\""
 echo ""
 echo "2. AppleMusicApp.kt NavHost — ensure these entries exist:"
-echo "   composable(\"${Routes.PLAYER}?index={index}\", ...) { MusicPlayerScreen(...) }"
-echo "   composable(\"${Routes.ARTIST}?index={index}\", ...) { ArtistScreen(...) }"
+echo '   composable(\"${Routes.PLAYER}?index={index}\", ...) { MusicPlayerScreen(...) }'
+echo '   composable(\"${Routes.ARTIST}?index={index}\", ...) { ArtistScreen(...) }'
 echo '   composable(Routes.MUSIC_LIST) { MusicListScreen(...) }'
 echo '   composable(Routes.ARTIST_LIST) { ArtistListScreen(...) }'
 echo ""
